@@ -1,0 +1,11 @@
+{
+	"files.eol": "\n",
+	"[lua]": {
+		"editor.defaultFormatter": "JohnnyMorganz.stylua",
+		"editor.formatOnSave": true,
+		"editor.insertSpaces": false,
+		"editor.tabSize": 4
+	},
+	"Lua.runtime.version": "Lua 5.1",
+	"Lua.diagnostics.globals": ["SealTrackerDB", "SLASH_SEALTRACKER1", "SLASH_SEALTRACKER2", "SealTracker_OpenOptions"]
+}

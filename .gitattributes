@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.tga binary
+*.blp binary
+*.png binary
+*.ogg binary
+*.mp3 binary

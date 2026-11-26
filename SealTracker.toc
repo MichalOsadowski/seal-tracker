@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: SealTracker
+## Notes: Shows the remaining duration of your Paladin seal on its action buttons.
+## Author: MichalOsadowski
+## Version: 0.4.1
+## Category: Combat
+## IconTexture: Interface\Icons\Ability_ThunderBolt
+## SavedVariables: SealTrackerDB
+## AddonCompartmentFunc: SealTracker_OpenOptions
+
+Seals.lua
+Format.lua
+Core.lua
+Options.lua
+Minimap.lua
